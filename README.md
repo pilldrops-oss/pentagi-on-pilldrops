@@ -12,7 +12,7 @@ Run [PentAGI](https://github.com/vxcontrol/pentagi), the open-source AI penetrat
 4. Open the preview and sign in as `admin@pentagi.com`. The password is generated on first start; read it with:
 
    ```sh
-   pilldrops exec <sandbox-id> -- cat pentagi-on-pilldrops/admin-password.txt
+   pilldrops exec <sandbox-id> -- cat pd-repo/admin-password.txt
    ```
 
 ## What it needs
