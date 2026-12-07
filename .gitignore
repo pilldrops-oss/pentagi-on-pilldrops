@@ -1,0 +1,5 @@
+.env
+admin-password.txt
+docker-compose.yml
+example.*.provider.yml
+docker-ssl/

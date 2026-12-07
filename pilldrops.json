@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "template": "docker",
+  "resources": { "vcpu": 4, "memory_mb": 8192, "storage_mb": 25600 },
+  "start": "bash start.sh",
+  "port": 8443,
+  "env": ["ANTHROPIC_API_KEY"]
+}
