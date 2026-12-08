@@ -2,6 +2,8 @@
 
 Run [PentAGI](https://github.com/vxcontrol/pentagi), the open-source AI penetration testing agent, in its own isolated machine. PentAGI plans the test, runs tools like nmap and sqlmap inside containers, and writes a report. On PillDrops all of it runs inside one sandbox, so nothing touches your laptop.
 
+See [`sample-report.md`](sample-report.md) for a real report from a scoped run against a bundled vulnerable app.
+
 [![Run on PillDrops](https://img.shields.io/badge/Run%20on-PillDrops-111?style=for-the-badge)](https://pilldrops.com/run?repo=pilldrops-oss/pentagi-on-pilldrops)
 
 ## Run it
