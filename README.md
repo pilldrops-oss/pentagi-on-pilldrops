@@ -19,7 +19,7 @@ See [`sample-report.md`](sample-report.md) for a real report from a scoped run a
 
 ## What it needs
 
-4 vCPU, 8 GB of memory and 25 GB of disk, which is the **Standard** plan or higher. See [pricing](https://pilldrops.com/pricing).
+4 vCPU, 8 GB of memory and 60 GB of disk, which is the **Large** plan or higher. PentAGI unpacks its images and a full Kali toolset to around 25 GB, and each scan needs room on top of that, so smaller plans run out of disk mid-scan. See [pricing](https://pilldrops.com/pricing).
 
 ## Test only what you own
 
